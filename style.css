@@ -20,9 +20,10 @@
 
   .center {
   
-  position: absolute;
-  left: 50%;
-  transform: translateX(-50%);
+  width: 390px;
+    height:7220x;
+    position: absolute;
+    user-select: none;
 }
   
   #card {
@@ -42,4 +43,5 @@
 
 
     
+
   }
